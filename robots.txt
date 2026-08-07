@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /tack.html
 
-# Sitemap
 Sitemap: https://kopa-recensioner.com/sitemap.xml
