@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /tack.html
-
-Sitemap: https://kopa-recensioner.com/sitemap.xml
